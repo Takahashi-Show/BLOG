@@ -1,7 +1,7 @@
-baseURL = "https://blog.example.com/"
+baseURL = "https://takahashishow.cv/"
 locale = "zh-CN"
 defaultContentLanguage = "zh"
-title = "[BLOG_TITLE]"
+title = "TakahashiShow | Personal Page"
 theme = "PaperMod"
 enableRobotsTXT = true
 hasCJKLanguage = true
@@ -17,8 +17,8 @@ buildFuture = false
 
 [params]
   env = "production"
-  description = "[BLOG_DESCRIPTION]"
-  author = "[AUTHOR]"
+  description = "Takahashi Show — personal page."
+  author = "Takahashi Show"
   DateFormat = "2006-01-02"
   defaultTheme = "auto"
   disableThemeToggle = false
@@ -40,13 +40,22 @@ buildFuture = false
     disableHLJS = true
     disableFingerprinting = true
 
+  [params.profileMode]
+    enabled = true
+    title = "Takahashi Show"
+    subtitle = "写点东西，留个地方。"
+    imageUrl = "/avatar.png"
+    imageWidth = 120
+    imageHeight = 120
+    imageTitle = "Takahashi Show"
+
   [params.homeInfoParams]
-    Title = "你好 👋"
-    Content = "这里记录技术、折腾和一些想法。"
+    Title = "Takahashi Show"
+    Content = "写点东西，留个地方。"
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/[USER]"
+    url = "https://github.com/Takahashi-Show"
 
   [[params.socialIcons]]
     name = "rss"
@@ -78,7 +87,7 @@ buildFuture = false
   [languages.zh]
     label = "中文"
     weight = 1
-    title = "[BLOG_TITLE]"
+    title = "TakahashiShow | Personal Page"
 
 [markup]
   [markup.highlight]
