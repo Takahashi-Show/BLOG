@@ -1,0 +1,92 @@
+baseURL = "https://blog.example.com/"
+locale = "zh-CN"
+defaultContentLanguage = "zh"
+title = "[BLOG_TITLE]"
+theme = "PaperMod"
+enableRobotsTXT = true
+hasCJKLanguage = true
+enableEmoji = true
+buildDrafts = false
+buildFuture = false
+
+[pagination]
+  pagerSize = 8
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params]
+  env = "production"
+  description = "[BLOG_DESCRIPTION]"
+  author = "[AUTHOR]"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  ShowToc = true
+  TocOpen = false
+  hidemeta = false
+  comments = false
+
+  [params.assets]
+    favicon = "/favicon.ico"
+    disableHLJS = true
+    disableFingerprinting = true
+
+  [params.homeInfoParams]
+    Title = "你好 👋"
+    Content = "这里记录技术、折腾和一些想法。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/[USER]"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 20
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 30
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 40
+
+[languages]
+  [languages.zh]
+    label = "中文"
+    weight = 1
+    title = "[BLOG_TITLE]"
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+  [markup.goldmark.renderer]
+    unsafe = true
+
+[minify]
+  disableXML = true
+  minifyOutput = true
